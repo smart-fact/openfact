@@ -1,3 +1,5 @@
+> Archived arrival-only trial. See the [current walkthrough](https://openfact.co.uk/connected-factory/) for timed operations.
+
 # Can a tabletop factory run itself?
 
 The clipboard says eight kits. The production record says the job has reached Packing. The tote contains fourteen brackets. Can you send it out?
@@ -36,7 +38,7 @@ python3 arrivals.py examples/connected.csv
 python3 -m unittest
 ```
 
-To replay your own log, save it as factory.jsonl in that folder and run `python3 replay.py factory.jsonl`. The independent Python reader checks the station sequence and recalculates the count from the mass. Try selecting bay 3 with tote 015 and repeating the route. The two jobs retain their own progress.
+This replay reads logs from the archived trial only. For a log from the current demo, run `python3 worklog.py factory.jsonl`. The independent Python reader checks the station sequence and recalculates the count from the mass. Try selecting bay 3 with tote 015 and repeating the route. The two jobs retain their own progress.
 
 ## Why stop at review?
 

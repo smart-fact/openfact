@@ -6,13 +6,13 @@ Start with the [documentation](https://openfact.co.uk/), or choose an experiment
 
 | Project | First experiment | What you need |
 | --- | --- | --- |
-| [Tabletop factory](https://github.com/smart-fact/openfact-tabletop-factory) | Move a job through Cutting, Assembly and Packing | Browser, then optional Pico 2 or NanoC6 |
+| [Tabletop factory](https://github.com/smart-fact/openfact-tabletop-factory) | Identify a job and record timed operations | Browser, then optional Pico 2 or NanoC6 |
 | [Clipboard dock](https://github.com/smart-fact/openfact-clipboard-dock) | Move a held job between bays | Desktop preview, or M5Paper and RFID2 |
 | [Box station](https://github.com/smart-fact/openfact-box-station) | Estimate a count from net weight | Python and synthetic weights |
 
 ## How the projects fit together
 
-The tabletop factory records arrivals. The dock reports the latest observation in each bay. A weight reading estimates a quantity. Only the first is a record of a process step. Never infer completion from a missing tag or a lighter box.
+The [workstation](https://openfact.co.uk/workstation/) records operator-confirmed work, pauses and problems. The dock reports the latest observation in each bay. A weight reading estimates a quantity. Only the first is a record of a process step. Never infer completion from a missing tag or a lighter box.
 
 [Core](https://github.com/smart-fact/openfact-core) documents the experimental dock messages. [Integrations](https://github.com/smart-fact/openfact-integrations) shows how to use a tabletop export locally. The examples run independently.
 
@@ -26,9 +26,15 @@ These are bench experiments. Use synthetic jobs and isolated test equipment. Phy
 
 Local development material. No open licence has been assigned yet. [OpenFACT project guide](https://openfact.co.uk/)
 
-## Connected factory
+## Tabletop factory
 
-[Open the simulation](https://openfact.co.uk/assets/lab/factory.html) · [Read the walkthrough](line/feature.md)
+[Try the connected simulation](https://openfact.co.uk/connected-factory/). Choose 14284 and run Cutting, Assembly and Packing, identifying the job at each bench. Tote 014 starts two brackets short. Check the kit before release.
+
+Both new demos build from Workstation/app in openfact-tabletop-factory. See [source downloads](https://openfact.co.uk/developers/) for the application, device models and integration scripts. Use worklog.py for new Events downloads.
+
+## Archived arrival-only simulation
+
+[Read the walkthrough](line/feature.md)
 
 The connected trial uses separate example tote assignments to match the dock's printed job sheets. The HTML includes the CAD views and shared state. It works offline, requires no account and does not connect to physical devices. Export before reloading.
 
