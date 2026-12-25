@@ -10,3 +10,6 @@ __pycache__/
 *.elf
 dock_wifi.h
 backups/
+
+node_modules/
+line/dist/

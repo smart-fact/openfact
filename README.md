@@ -25,3 +25,18 @@ These are bench experiments. Use synthetic jobs and isolated test equipment. Phy
 ## Release status
 
 Local development material. No open licence has been assigned yet. [OpenFACT project guide](https://openfact.co.uk/)
+
+## Connected factory
+
+[Open the simulation](https://openfact.co.uk/assets/lab/factory.html) · [Read the walkthrough](line/feature.md)
+
+The connected trial uses separate example tote assignments to match the dock's printed job sheets. The HTML includes the CAD views and shared state. It works offline, requires no account and does not connect to physical devices. Export before reloading.
+
+To rebuild, extract the tabletop, dock and box source ZIPs beside this repository, retaining their openfact- names. Alternatively set OPENFACT_REPOS to their parent directory. Use Node.js 20+, npm and Python 3.9+. From this repository root run
+
+```sh
+npm install --prefix line --no-save three@0.180.0 esbuild@0.25.10
+python3 line/build.py
+```
+
+Open `line/dist/index.html`. Use a browser with WebGL 2 and gzip DecompressionStream support for the 3D models. The form controls also work without 3D. The bundled line.cjs mirrors OpenFACT Core. The Raspberry Pi model notice is in line/Pico-LICENSE.txt and the build includes the Three.js licence. The sample session and Python checks are in the Integrations download.
