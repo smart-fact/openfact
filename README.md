@@ -6,6 +6,8 @@ Start with the [documentation](https://openfact.co.uk/), or choose an experiment
 
 | Project | First experiment | What you need |
 | --- | --- | --- |
+| [OpenFACT Core](https://openfact.co.uk/core/) | Run diagnostics and compare two rear mounts | Pico 2 W, 2.9 inch Waveshare and Chain RGB |
+| [Order Check](https://openfact.co.uk/order-check/) | Scan a job, apply a hold and scan again | Browser or Core with the PC bridge |
 | [Tabletop factory](https://github.com/smart-fact/openfact-tabletop-factory) | Identify a job and record timed operations | Browser, then optional Pico 2 or NanoC6 |
 | [Clipboard dock](https://github.com/smart-fact/openfact-clipboard-dock) | Move a held job between bays | Desktop preview, or M5Paper and RFID2 |
 | [Box station](https://github.com/smart-fact/openfact-box-station) | Estimate a count from net weight | Python and synthetic weights |
@@ -14,7 +16,7 @@ Start with the [documentation](https://openfact.co.uk/), or choose an experiment
 
 The [workstation](https://openfact.co.uk/workstation/) records operator-confirmed work, pauses and problems. The dock reports the latest observation in each bay. A weight reading estimates a quantity. Only the first is a record of a process step. Never infer completion from a missing tag or a lighter box.
 
-[Core](https://github.com/smart-fact/openfact-core) documents the experimental dock messages. [Integrations](https://github.com/smart-fact/openfact-integrations) shows how to use a tabletop export locally. The examples run independently.
+[Core](https://github.com/smart-fact/openfact-core) provides a shared terminal, printable fit samples, CircuitPython build and experimental dock messages. [Integrations](https://github.com/smart-fact/openfact-integrations) shows how to use a tabletop export locally. The examples run independently.
 
 ## Share a build
 
