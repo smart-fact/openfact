@@ -24,9 +24,9 @@ Include the project revision, board model, wiring, power supply, software versio
 
 These are bench experiments. Use synthetic jobs and isolated test equipment. Physical builds and production integrations still need validation.
 
-## Release status
+## Licence
 
-Local development material. No open licence has been assigned yet. [OpenFACT project guide](https://openfact.co.uk/)
+Under the Apache License 2.0. [LICENSING.md](LICENSING.md) says which covers what, and whose the other parts are. This is experimental work and comes without a warranty. [OpenFACT project guide](https://openfact.co.uk/)
 
 ## Tabletop factory
 
